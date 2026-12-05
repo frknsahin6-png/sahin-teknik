@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Şahin Teknik | Ev Su Arıtma Sistemleri &amp; Her Marka Filtre Bakımı</title>
+  <meta name="description" content="Şahin Teknik - Ev tipi su arıtma cihazı satışı, ücretsiz keşif ve montaj, her marka ve modele uygun periyodik filtre bakımı ve teknik servis." />
+  <meta name="theme-color" content="#0369a1" />
+
+  <!-- Open Graph (WhatsApp / Sosyal Medya Link Paylaşım Görünümü) -->
+  <meta property="og:title" content="Şahin Teknik | Ev Su Arıtma Sistemleri &amp; Filtre Bakımı" />
+  <meta property="og:description" content="Her marka su arıtma cihazı filtre bakımı, sıfır cihaz satışı, montaj ve ücretsiz su ölçümü. Hemen ulaşın: 0533 622 25 24" />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#f0f9ff',
+              100: '#e0f2fe',
+              200: '#bae6fd',
+              500: '#0ea5e9',
+              600: '#0284c7',
+              700: '#0369a1',
+              800: '#075985',
+              900: '#0c4a6e',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+      padding-bottom: 84px; /* Mobil alt sabit bar boşluğu */
+    }
+    @media (min-width: 768px) {
+      body {
+        padding-bottom: 0;
+      }
+    }
+    .glass-nav {
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    .hero-gradient {
+      background: radial-gradient(circle at top right, #e0f2fe 0%, #f0f9ff 45%, #ffffff 100%);
+    }
+    .water-card-shadow {
+      box-shadow: 0 12px 32px -8px rgba(3, 105, 161, 0.12);
+    }
+    input[type="range"] {
+      accent-color: #0284c7;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-brand-600 selection:text-white">
+
+  <!-- ÜST BİLGİ ŞERİDİ -->
+  <div class="bg-brand-900 text-white text-xs sm:text-sm py-2 px-4 text-center font-medium">
+    <span>💧 Aynı Gün Servis &amp; Ücretsiz Yerinde Su Kalite (TDS) Ölçümü — </span>
+    <a href="tel:+905336222524" class="underline font-bold hover:text-brand-200 ml-1">0533 622 25 24</a>
+  </div>
+
+  <!-- ÜST MENÜ (NAVBAR) -->
+  <header class="sticky top-0 z-40 glass-nav border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <!-- Logo -->
+      <a href="#" class="flex items-center gap-2.5 group">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-500 to-brand-700 text-white flex items-center justify-center shadow-md shadow-brand-600/20">
+          <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
+          </svg>
+        </div>
+        <div>
+          <span class="block font-extrabold text-lg tracking-tight text-slate-900 leading-none">ŞAHİN TEKNİK</span>
+          <span class="block text-[11px] font-semibold text-brand-600 tracking-wide mt-0.5">SU ARITMA SİSTEMLERİ</span>
+        </div>
+      </a>
+
+      <!-- Masaüstü Menü -->
+      <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-slate-600">
+        <a href="#hizmetler" class="hover:text-brand-600 transition">Hizmetlerimiz</a>
+        <a href="#bakim-testi" class="hover:text-brand-600 transition">Bakım Testi</a>
+        <a href="#tasarruf" class="hover:text-brand-600 transition">Tasarruf Hesapla</a>
+        <a href="#sss" class="hover:text-brand-600 transition">S.S.S.</a>
+      </nav>
+
+      <!-- Sağ Hızlı Butonlar -->
+      <div class="flex items-center gap-2">
+        <button onclick="downloadVCard()" title="Rehbere Kaydet" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs sm:text-sm font-bold transition cursor-pointer">
+          <svg class="w-4 h-4 text-brand-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2-5a4 4 0 11-8 0 4 4 0 018 0zM3 20a6 6 0 0112 0v1H3v-1z" />
+          </svg>
+          <span>Rehbere Kaydet</span>
+        </button>
+        <a href="https://wa.me/+905336222524?text=Merhaba%20%C5%9Eahin%20Teknik%2C%20su%20ar%C4%B1tma%20sistemleri%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold shadow-sm transition">
+          <span>WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO (ANA KARŞILAMA ALANI) -->
+  <section class="hero-gradient pt-8 pb-14 sm:pt-14 sm:pb-20 border-b border-slate-200/70 overflow-hidden">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-10 items-center">
+      <!-- Sol İçerik -->
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-100/90 border border-brand-200 text-brand-800 text-xs sm:text-sm font-bold">
+          <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+          <span>Ev Tipi Su Arıtma Satış &amp; Teknik Servis</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 leading-[1.15] tracking-tight">
+          Evinizde Her An <span class="text-brand-600">Taze, Sağlıklı ve Ekonomik</span> İçme Suyu
+        </h1>
+
+        <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
+          <strong>Şahin Teknik</strong> olarak sıfır ev tipi su arıtma cihazı satışı, profesyonel montaj ve <strong>piyasadaki her marka ve modele uygun periyodik filtre bakımı</strong> hizmeti sunuyoruz. Damacana taşıma derdine son verin.
+        </p>
+
+        <!-- Ana Dönüşüm Butonları -->
+        <div class="flex flex-col sm:flex-row gap-3 pt-1">
+          <a href="https://wa.me/+905336222524?text=Merhaba%20%C5%9Eahin%20Teknik%2C%20su%20ar%C4%B1tma%20cihaz%C4%B1%20veya%20filtre%20bak%C4%B1m%C4%B1%20i%C3%A7in%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-base shadow-lg shadow-emerald-600/25 transition">
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+              <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+            </svg>
+            <span>WhatsApp'tan Hemen Yaz</span>
+          </a>
+
+          <a href="tel:+905336222524" class="inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-2xl bg-brand-700 hover:bg-brand-800 text-white font-bold text-base shadow-lg shadow-brand-700/20 transition">
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+            </svg>
+            <span>Ara: 0533 622 25 24</span>
+          </a>
+        </div>
+
+        <!-- Güven Rozetleri -->
+        <div class="grid grid-cols-3 gap-3 pt-2 max-w-lg">
+          <div class="bg-white/90 border border-slate-200/80 rounded-xl p-3 text-center">
+            <span class="block font-extrabold text-brand-700 text-sm sm:text-base">Her Marka</span>
+            <span class="block text-[11px] sm:text-xs text-slate-500 font-medium">Filtre Bakımı</span>
+          </div>
+          <div class="bg-white/90 border border-slate-200/80 rounded-xl p-3 text-center">
+            <span class="block font-extrabold text-brand-700 text-sm sm:text-base">Sıfır Cihaz</span>
+            <span class="block text-[11px] sm:text-xs text-slate-500 font-medium">Satış &amp; Montaj</span>
+          </div>
+          <div class="bg-white/90 border border-slate-200/80 rounded-xl p-3 text-center">
+            <span class="block font-extrabold text-brand-700 text-sm sm:text-base">Ücretsiz</span>
+            <span class="block text-[11px] sm:text-xs text-slate-500 font-medium">TDS Su Ölçümü</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sağ Görsel Kartı -->
+      <div class="lg:col-span-5">
+        <div class="relative rounded-3xl overflow-hidden bg-gradient-to-br from-brand-600 to-brand-900 water-card-shadow border-4 border-white">
+          <img
+            src="https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=900&q=80"
+            alt="Temiz ve sağlıklı içme suyu"
+            class="w-full h-72 sm:h-96 object-cover"
+            onerror="this.style.display='none'"
+          />
+          <div class="p-5 bg-white">
+            <div class="flex items-center justify-between gap-3">
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-brand-600">NFC Dijital Kartvizit</p>
+                <p class="text-base font-extrabold text-slate-900 mt-0.5">Şahin Teknik İletişim Kartı</p>
+              </div>
+              <button onclick="downloadVCard()" class="px-3.5 py-2 rounded-xl bg-brand-50 hover:bg-brand-100 text-brand-700 font-bold text-xs border border-brand-200 transition cursor-pointer">
+                + Kişilere Ekle
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HİZMETLERİMİZ -->
+  <section id="hizmetler" class="py-14 sm:py-20 max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <span class="text-xs font-extrabold uppercase tracking-widest text-brand-600">Neler Yapıyoruz?</span>
+      <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 mt-2">Cihaz Satışından Periyodik Bakıma Tam Hizmet</h2>
+      <p class="text-slate-600 mt-3 text-sm sm:text-base">Evinizin su basıncına ve ihtiyacına en uygun sistemi kuruyor, mevcut cihazınızın markası ne olursa olsun bakımını üstleniyoruz.</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <!-- Kart 1: Sıfır Cihaz Satışı -->
+      <div class="bg-white rounded-3xl border border-slate-200/90 overflow-hidden water-card-shadow flex flex-col">
+        <div class="h-48 bg-brand-100 overflow-hidden">
+          <img
+            src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80"
+            alt="Modern mutfak su arıtma musluğu"
+            class="w-full h-full object-cover"
+            onerror="this.style.display='none'"
+          />
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-lg bg-brand-50 text-brand-700 text-xs font-bold mb-3">Satış &amp; Kurulum</span>
+            <h3 class="text-xl font-extrabold text-slate-900">Sıfır Su Arıtma Cihazı Satışı</h3>
+            <p class="text-slate-600 text-sm mt-2.5 leading-relaxed">
+              Tezgah altı şık kapalı kasa sistemler, düşük su basıncına uygun pompalı modeller ve çok aşamalı mineral destekli arıtma cihazları. Ücretsiz keşif ve anahtar teslim montaj dahildir.
+            </p>
+            <ul class="mt-4 space-y-2 text-xs sm:text-sm text-slate-700 font-medium">
+              <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">✓</span> Pompalı ve pompasız seçenekler</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">✓</span> Mineral &amp; Alkali pH dengeleyici sistem</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">✓</span> Güncel stok ve özel fiyat bilgisi</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/+905336222524?text=Merhaba%20%C5%9Eahin%20Teknik%2C%20s%C4%B1f%C4%B1r%20ev%20su%20ar%C4%B1tma%20cihaz%C4%B1%20se%C3%A7enekleri%20ve%20fiyatlar%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" class="mt-6 w-full inline-flex items-center justify-center py-3 px-4 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm transition">
+            Güncel Cihaz &amp; Fiyat Sor
+          </a>
+        </div>
+      </div>
+
+      <!-- Kart 2: Her Türlü Filtre Bakımı -->
+      <div class="bg-white rounded-3xl border-2 border-brand-500 overflow-hidden water-card-shadow flex flex-col relative">
+        <div class="absolute top-3 right-3 z-10 px-3 py-1 rounded-full bg-emerald-600 text-white text-xs font-extrabold shadow">
+          En Çok Tercih Edilen
+        </div>
+        <div class="h-48 bg-brand-100 overflow-hidden">
+          <img
+            src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=800&q=80"
+            alt="Su arıtma filtre bakımı ve teknik servis"
+            class="w-full h-full object-cover"
+            onerror="this.style.display='none'"
+          />
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-lg bg-emerald-50 text-emerald-700 text-xs font-bold mb-3">Tüm Markalarla Uyumlu</span>
+            <h3 class="text-xl font-extrabold text-slate-900">Her Türlü Filtre Bakımı</h3>
+            <p class="text-slate-600 text-sm mt-2.5 leading-relaxed">
+              Cihazınızın markası ve modeli ne olursa olsun; açık kasa, kapalı kasa, inline ve housing sistemlerin tamamına birebir uyumlu kaliteli filtre değişimi yapıyoruz.
+            </p>
+            <ul class="mt-4 space-y-2 text-xs sm:text-sm text-slate-700 font-medium">
+              <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">✓</span> 6 aylık ve yıllık komple filtre seti</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">✓</span> Membran değişimi &amp; tank hava ayarı</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">✓</span> Bakım sonrası TDS cihazı ile su testi</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/+905336222524?text=Merhaba%20%C5%9Eahin%20Teknik%2C%20su%20ar%C4%B1tma%20cihaz%C4%B1m%20i%C3%A7in%20filtre%20bak%C4%B1m%20randevusu%20almak%20istiyorum." target="_blank" rel="noopener" class="mt-6 w-full inline-flex items-center justify-center py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm transition">
+            Filtre Bakım Randevusu Al
+          </a>
+        </div>
+      </div>
+
+      <!-- Kart 3: Arıza, Taşıma ve Yedek Parça -->
+      <div class="bg-white rounded-3xl border border-slate-200/90 overflow-hidden water-card-shadow flex flex-col">
+        <div class="h-48 bg-brand-100 overflow-hidden">
+          <img
+            src="https://images.unsplash.com/photo-1559825481-12a05cc00344?auto=format&fit=crop&w=800&q=80"
+            alt="Su arıtma yedek parça ve teknik onarım"
+            class="w-full h-full object-cover"
+            onerror="this.style.display='none'"
+          />
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-lg bg-sky-50 text-sky-700 text-xs font-bold mb-3">Teknik Servis</span>
+            <h3 class="text-xl font-extrabold text-slate-900">Arıza Onarımı &amp; Söküm-Montaj</h3>
+            <p class="text-slate-600 text-sm mt-2.5 leading-relaxed">
+              Su sızıntısı, musluk arızası, genleşme tankı değişimi, pompa/adaptör onarımı ve taşınma durumlarında cihazınızın sökülüp yeni adresinize kurulumu.
+            </p>
+            <ul class="mt-4 space-y-2 text-xs sm:text-sm text-slate-700 font-medium">
+              <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">✓</span> Su kaçağı ve basınç sorunu çözümü</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">✓</span> Ev taşıma söküm &amp; yeniden montaj</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">✓</span> Musluk, tank, hortum ve valf değişimi</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/+905336222524?text=Merhaba%20%C5%9Eahin%20Teknik%2C%20su%20ar%C4%B1tma%20cihaz%C4%B1mda%20teknik%20servis%20%2F%20montaj%20ihtiyac%C4%B1m%20var." target="_blank" rel="noopener" class="mt-6 w-full inline-flex items-center justify-center py-3 px-4 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm transition">
+            Teknik Servis Çağır
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 AŞAMALI ARITMA SÜRECİ -->
+  <section class="bg-white py-14 border-y border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs font-extrabold uppercase tracking-widest text-brand-600">Sağlıklı Su Teknolojisi</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">Şebeke Suyu Bardağınıza Nasıl Ulaşır?</h2>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-6 gap-4">
+        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 text-center">
+          <div class="w-9 h-9 mx-auto rounded-full bg-brand-600 text-white font-extrabold flex items-center justify-center text-sm mb-2.5">1</div>
+          <h4 class="font-bold text-slate-900 text-sm">Sediment Filtre</h4>
+          <p class="text-xs text-slate-500 mt-1">Pas, kum, çamur ve tortuları tutar.</p>
+        </div>
+        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 text-center">
+          <div class="w-9 h-9 mx-auto rounded-full bg-brand-600 text-white font-extrabold flex items-center justify-center text-sm mb-2.5">2</div>
+          <h4 class="font-bold text-slate-900 text-sm">Granül Karbon</h4>
+          <p class="text-xs text-slate-500 mt-1">Klor ve kötü kokuyu giderir.</p>
+        </div>
+        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 text-center">
+          <div class="w-9 h-9 mx-auto rounded-full bg-brand-600 text-white font-extrabold flex items-center justify-center text-sm mb-2.5">3</div>
+          <h4 class="font-bold text-slate-900 text-sm">Blok Karbon</h4>
+          <p class="text-xs text-slate-500 mt-1">Organik kimyasalları süzer.</p>
+        </div>
+        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 text-center">
+          <div class="w-9 h-9 mx-auto rounded-full bg-brand-700 text-white font-extrabold flex items-center justify-center text-sm mb-2.5">4</div>
+          <h4 class="font-bold text-slate-900 text-sm">Membran Filtre</h4>
+          <p class="text-xs text-slate-500 mt-1">Ağır metal, kireç ve bakterileri ayırır.</p>
+        </div>
+        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 text-center">
+          <div class="w-9 h-9 mx-auto rounded-full bg-brand-600 text-white font-extrabold flex items-center justify-center text-sm mb-2.5">5</div>
+          <h4 class="font-bold text-slate-900 text-sm">Tatlandırıcı</h4>
+          <p class="text-xs text-slate-500 mt-1">Hindistan cevizi kabuğu ile yumuşak içim sağlar.</p>
+        </div>
+        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 text-center">
+          <div class="w-9 h-9 mx-auto rounded-full bg-emerald-600 text-white font-extrabold flex items-center justify-center text-sm mb-2.5">6</div>
+          <h4 class="font-bold text-slate-900 text-sm">Mineral &amp; Alkali</h4>
+          <p class="text-xs text-slate-500 mt-1">Kalsiyum, magnezyum ekler, pH dengeler.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ETKİLEŞİMLİ ARAÇLAR: BAKIM TESTİ & DAMACANA TASARRUF HESAPLAYICI -->
+  <section id="bakim-testi" class="py-14 sm:py-20 max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="grid lg:grid-cols-2 gap-8">
+
+      <!-- 1. Hızlı Durum & Bakım Testi -->
+      <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 water-card-shadow">
+        <span class="inline-block px-3 py-1 rounded-full bg-brand-50 text-brand-700 text-xs font-extrabold mb-3">10 Saniyede Kontrol</span>
+        <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900">Cihazınızın Durumunu Seçin</h3>
+        <p class="text-sm text-slate-600 mt-1.5">Size uygun işlemi belirleyip tek tuşla WhatsApp üzerinden randevu oluşturun.</p>
+
+        <div class="grid gap-2.5 mt-5" id="diagnosisOptions">
+          <button type="button" onclick="selectDiagnosis(0)" class="diag-btn text-left p-3.5 rounded-2xl border-2 border-brand-600 bg-brand-50/70 font-bold text-sm text-slate-900 transition cursor-pointer">
+            🕒 Filtre değişiminin üzerinden 6 aydan fazla geçti
+          </button>
+          <button type="button" onclick="selectDiagnosis(1)" class="diag-btn text-left p-3.5 rounded-2xl border border-slate-200 hover:border-brand-400 font-semibold text-sm text-slate-700 transition cursor-pointer">
+            💧 Suyun tadı, kokusu değişti veya çayda tortu/kireç oluşuyor
+          </button>
+          <button type="button" onclick="selectDiagnosis(2)" class="diag-btn text-left p-3.5 rounded-2xl border border-slate-200 hover:border-brand-400 font-semibold text-sm text-slate-700 transition cursor-pointer">
+            🚰 Arıtma musluğundan su çok az akıyor veya tank dolmuyor
+          </button>
+          <button type="button" onclick="selectDiagnosis(3)" class="diag-btn text-left p-3.5 rounded-2xl border border-slate-200 hover:border-brand-400 font-semibold text-sm text-slate-700 transition cursor-pointer">
+            🏠 Evime yeni su arıtma cihazı taktırmak istiyorum
+          </button>
+        </div>
+
+        <div class="mt-5 p-4 rounded-2xl bg-slate-900 text-white">
+          <p id="diagTitle" class="font-extrabold text-brand-300 text-sm">Önerilen İşlem: Periyodik Ön Filtre Bakımı</p>
+          <p id="diagDesc" class="text-xs sm:text-sm text-slate-300 mt-1 leading-relaxed">
+            Dolan ön filtreler zamanla ana membranı tıkar ve bakteri üremesine yol açabilir. Cihazınızın markasına birebir uyumlu filtre seti ile yerinde değişim önerilir.
+          </p>
+          <a id="diagWhatsappBtn" href="https://wa.me/+905336222524?text=Merhaba%20%C5%9Eahin%20Teknik%2C%20filtre%20de%C4%9Fi%C5%9Fiminin%20%C3%BCzerinden%206%20ay%20ge%C3%A7ti%2C%20bak%C4%B1m%20randevusu%20almak%20istiyorum." target="_blank" rel="noopener" class="mt-4 w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-sm transition">
+            <span>Bu Durum İçin WhatsApp'tan Yaz</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- 2. Damacana Tasarruf Hesaplayıcı -->
+      <div id="tasarruf" class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 water-card-shadow flex flex-col justify-between">
+        <div>
+          <span class="inline-block px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-extrabold mb-3">Cebinizi Koruyun</span>
+          <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900">Yıllık Damacana Masrafı Hesaplayıcı</h3>
+          <p class="text-sm text-slate-600 mt-1.5">Haftalık damacana tüketiminizi seçin, arıtma cihazına geçtiğinizde yılda ne kadar tasarruf edeceğinizi görün.</p>
+
+          <div class="mt-6 space-y-5">
+            <div>
+              <div class="flex justify-between text-sm font-bold mb-1.5">
+                <span class="text-slate-700">Haftalık Tüketim:</span>
+                <span class="text-brand-700"><span id="bottleCountLabel">3</span> Damacana / Hafta</span>
+              </div>
+              <input id="bottleSlider" type="range" min="1" max="10" value="3" oninput="calculateSavings()" class="w-full h-2 bg-slate-200 rounded-lg cursor-pointer" />
+            </div>
+
+            <div>
+              <div class="flex justify-between text-sm font-bold mb-1.5">
+                <span class="text-slate-700">1 Damacana Fiyatı:</span>
+                <span class="text-brand-700"><span id="bottlePriceLabel">110</span> TL</span>
+              </div>
+              <input id="priceSlider" type="range" min="70" max="200" step="5" value="110" oninput="calculateSavings()" class="w-full h-2 bg-slate-200 rounded-lg cursor-pointer" />
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-6 p-5 rounded-2xl bg-gradient-to-br from-brand-50 to-emerald-50 border border-brand-200">
+          <div class="grid grid-cols-2 gap-4 text-center">
+            <div>
+              <span class="block text-xs font-semibold text-slate-500">Yıllık Damacana Gideriniz</span>
+              <span id="yearlyCost" class="block text-xl sm:text-2xl font-extrabold text-slate-900 mt-1">17.160 TL</span>
+            </div>
+            <div class="border-l border-brand-200">
+              <span class="block text-xs font-semibold text-emerald-700">3 Yılda Cebinizde Kalan</span>
+              <span id="threeYearCost" class="block text-xl sm:text-2xl font-extrabold text-emerald-600 mt-1">51.480 TL</span>
+            </div>
+          </div>
+          <a href="https://wa.me/+905336222524?text=Merhaba%20%C5%9Eahin%20Teknik%2C%20damacana%20yerine%20ev%20su%20ar%C4%B1tma%20sistemi%20kurdurmak%20istiyorum.%20%C3%9Ccretsiz%20ke%C5%9Fif%20ve%20bilgi%20alabilir%20miyim%3F" target="_blank" rel="noopener" class="mt-4 w-full inline-flex items-center justify-center py-3 px-4 rounded-xl bg-brand-700 hover:bg-brand-800 text-white font-bold text-sm transition">
+            Ücretsiz Keşif &amp; Kurulum Bilgisi Al
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ÜCRETSİZ TDS SU ÖLÇÜMÜ & PAYLAŞIM KAMPANYA BANDI -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 pb-14">
+    <div class="rounded-3xl bg-gradient-to-r from-brand-800 via-brand-700 to-sky-600 p-6 sm:p-10 text-white shadow-xl flex flex-col lg:flex-row items-center justify-between gap-6">
+      <div class="space-y-2 text-center lg:text-left max-w-2xl">
+        <span class="inline-block px-3 py-1 rounded-full bg-white/15 text-xs font-bold uppercase tracking-wider">Ücretsiz Hizmet</span>
+        <h3 class="text-2xl sm:text-3xl font-extrabold">Evinizdeki Suyun Değerini Ücretsiz Ölçelim!</h3>
+        <p class="text-brand-100 text-sm sm:text-base">
+          Mevcut arıtma cihazınızın gerçekten temiz su üretip üretmediğini veya şebeke suyunuzun sertlik (TDS) değerini profesyonel ölçüm cihazımızla yerinde test ediyoruz.
+        </p>
+      </div>
+      <div class="flex flex-col sm:flex-row gap-3 shrink-0 w-full sm:w-auto">
+        <a href="https://wa.me/+905336222524?text=Merhaba%20%C5%9Eahin%20Teknik%2C%20evimdeki%20suyun%20kalitesini%20(TDS)%20%C3%BCcretsiz%20%C3%B6l%C3%A7t%C3%BCrmek%20istiyorum." target="_blank" rel="noopener" class="px-6 py-3.5 rounded-2xl bg-white text-brand-900 hover:bg-brand-50 font-extrabold text-sm text-center shadow transition">
+          Ücretsiz Ölçüm İste
+        </a>
+        <button onclick="shareSite()" class="px-5 py-3.5 rounded-2xl bg-brand-900/50 hover:bg-brand-900/70 border border-white/25 text-white font-bold text-sm text-center transition cursor-pointer">
+          🔗 Tanıdığına Öner / Paylaş
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIKÇA SORULAN SORULAR (SSS) -->
+  <section id="sss" class="py-12 max-w-4xl mx-auto px-4 sm:px-6">
+    <div class="text-center mb-8">
+      <span class="text-xs font-extrabold uppercase tracking-widest text-brand-600">Merak Edilenler</span>
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Sıkça Sorulan Sorular</h2>
+    </div>
+
+    <div class="space-y-3">
+      <details class="group bg-white rounded-2xl border border-slate-200 p-5 open:border-brand-400 transition">
+        <summary class="flex items-center justify-between font-bold text-slate-900 cursor-pointer list-none">
+          <span>Her marka su arıtma cihazının filtresi elinizde bulunur mu?</span>
+          <span class="text-brand-600 font-extrabold text-xl group-open:rotate-45 transition-transform">+</span>
+        </summary>
+        <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+          Evet. Kapalı kasa (inline), açık kasa (housing) ve tezgah altı tüm ev tipi su arıtma cihazlarıyla tam uyumlu filtre setlerimiz mevcuttur. Cihazınızın fotoğrafını WhatsApp üzerinden göndermeniz yeterlidir.
+        </p>
+      </details>
+
+      <details class="group bg-white rounded-2xl border border-slate-200 p-5 open:border-brand-400 transition">
+        <summary class="flex items-center justify-between font-bold text-slate-900 cursor-pointer list-none">
+          <span>Filtre değişimi ne sıklıkla yapılmalıdır?</span>
+          <span class="text-brand-600 font-extrabold text-xl group-open:rotate-45 transition-transform">+</span>
+        </summary>
+        <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+          Ön 3 filtre (Sediment ve Karbon filtreler) şebeke suyu kalitesine bağlı olarak ortalama <strong>6 ile 8 ayda bir</strong>, ana membran ve mineral filtreler ise <strong>12 ile 18 ayda bir</strong> yenilenmelidir.
+        </p>
+      </details>
+
+      <details class="group bg-white rounded-2xl border border-slate-200 p-5 open:border-brand-400 transition">
+        <summary class="flex items-center justify-between font-bold text-slate-900 cursor-pointer list-none">
+          <span>Binamızda su basıncı düşük, arıtma cihazı çalışır mı?</span>
+          <span class="text-brand-600 font-extrabold text-xl group-open:rotate-45 transition-transform">+</span>
+        </summary>
+        <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+          Evet. Su basıncının düşük olduğu daireler veya üst katlar için elektrikli <strong>pompalı su arıtma sistemleri</strong> kuruyoruz. Ücretsiz keşif sırasında tesisat basıncınızı kontrol ederek en doğru sistemi öneriyoruz.
+        </p>
+      </details>
+
+      <details class="group bg-white rounded-2xl border border-slate-200 p-5 open:border-brand-400 transition">
+        <summary class="flex items-center justify-between font-bold text-slate-900 cursor-pointer list-none">
+          <span>Taşındığımızda mevcut cihazımızı söküp yeni evimize takıyor musunuz?</span>
+          <span class="text-brand-600 font-extrabold text-xl group-open:rotate-45 transition-transform">+</span>
+        </summary>
+        <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+          Elbette. Mevcut arıtma cihazınızın eski evinizden sökülmesi, bağlantı parçalarının yenilenmesi ve yeni evinizin mutfağına montaj işlemini profesyonel olarak gerçekleştiriyoruz.
+        </p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ALT BİLGİ (FOOTER) -->
+  <footer class="bg-slate-900 text-slate-300 pt-12 pb-16 mt-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid md:grid-cols-3 gap-8 items-start">
+      <div>
+        <div class="flex items-center gap-2.5 text-white">
+          <div class="w-9 h-9 rounded-xl bg-brand-600 flex items-center justify-center font-extrabold">ŞT</div>
+          <span class="font-extrabold text-lg tracking-tight">ŞAHİN TEKNİK</span>
+        </div>
+        <p class="text-sm text-slate-400 mt-3 leading-relaxed">
+          Ev tipi su arıtma sistemleri satışı, montajı ve her marka cihaz için periyodik filtre bakım servisi.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-white text-sm uppercase tracking-wider mb-3">Hızlı İletişim</h4>
+        <ul class="space-y-2 text-sm">
+          <li>
+            <a href="tel:+905336222524" class="hover:text-white transition">📞 Telefon: 0533 622 25 24</a>
+          </li>
+          <li>
+            <a href="https://wa.me/+905336222524" target="_blank" rel="noopener" class="hover:text-emerald-400 transition">💬 WhatsApp Hattı: +90 533 622 25 24</a>
+          </li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-white text-sm uppercase tracking-wider mb-3">Dijital Kartvizit</h4>
+        <button onclick="downloadVCard()" class="w-full sm:w-auto px-5 py-3 rounded-xl bg-brand-600 hover:bg-brand-500 text-white font-bold text-sm transition cursor-pointer">
+          📲 Şahin Teknik'i Rehbere Kaydet
+        </button>
+      </div>
+    </div>
+
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 mt-10 pt-6 border-t border-slate-800 text-xs text-slate-500 flex flex-col sm:flex-row justify-between gap-2">
+      <span>© 2026 Şahin Teknik Su Arıtma Sistemleri. Tüm hakları saklıdır.</span>
+      <span>Hızlı Servis &amp; Güvenilir Çözüm</span>
+    </div>
+  </footer>
+
+  <!-- MOBİL ALT SABİT HIZLI ERİŞİM BARI (NFC KART OKUTANLAR İÇİN) -->
+  <div class="fixed bottom-0 inset-x-0 z-50 md:hidden bg-white/95 backdrop-blur-md border-t border-slate-200 px-3 py-2.5 shadow-[0_-6px_20px_rgba(0,0,0,0.08)]">
+    <div class="grid grid-cols-2 gap-2.5 max-w-md mx-auto">
+      <a href="tel:+905336222524" class="flex items-center justify-center gap-2 py-3 rounded-xl bg-brand-700 text-white font-extrabold text-sm shadow-sm active:scale-[0.99] transition">
+        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+        </svg>
+        <span>Hemen Ara</span>
+      </a>
+      <a href="https://wa.me/+905336222524?text=Merhaba%20%C5%9Eahin%20Teknik%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" class="flex items-center justify-center gap-2 py-3 rounded-xl bg-emerald-600 text-white font-extrabold text-sm shadow-sm active:scale-[0.99] transition">
+        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+          <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+        </svg>
+        <span>WhatsApp</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    const PHONE_NUMBER = "+905336222524";
+    const WHATSAPP_BASE = "https://wa.me/+905336222524";
+
+    // 1. Rehbere Kaydet (.vcf) - iPhone Safari & Android Uyumlu
+    function downloadVCard() {
+      const vcard = [
+        "BEGIN:VCARD",
+        "VERSION:3.0",
+        "N:Teknik;Şahin;;;",
+        "FN:Şahin Teknik - Su Arıtma",
+        "ORG:Şahin Teknik Su Arıtma Sistemleri",
+        "TITLE:Su Arıtma Satış & Her Marka Filtre Bakımı",
+        "TEL;TYPE=CELL,VOICE:+905336222524",
+        "NOTE:Ev tipi su arıtma cihazı satışı, montaj ve her marka filtre bakımı.",
+        "END:VCARD"
+      ].join("\n");
+
+      const dataUrl = "data:text/vcard;charset=utf-8," + encodeURIComponent(vcard);
+      const link = document.createElement("a");
+      link.href = dataUrl;
+      link.setAttribute("download", "Sahin-Teknik-Su-Aritma.vcf");
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+    }
+
+    // 2. Etkileşimli Bakım Testi
+    const diagnosisData = [
+      {
+        title: "Önerilen İşlem: Periyodik Ön Filtre Bakımı",
+        desc: "Dolan ön filtreler zamanla ana membranı tıkar ve bakteri üremesine yol açabilir. Cihazınızın markasına birebir uyumlu filtre seti ile yerinde değişim önerilir.",
+        msg: "Merhaba Şahin Teknik, filtre değişiminin üzerinden 6 ay geçti, bakım randevusu almak istiyorum."
+      },
+      {
+        title: "Önerilen İşlem: Tatlandırıcı, Membran ve TDS Kontrolü",
+        desc: "Suda tat/koku değişimi veya çayda kireç görülmesi membran ve post-karbon filtrelerin ömrünü tamamladığını gösterir. Ücretsiz TDS ölçümü ile kesin tespit yapalım.",
+        msg: "Merhaba Şahin Teknik, suyun tadında/kalitesinde değişim var, kontrol ve filtre bakımı için bilgi almak istiyorum."
+      },
+      {
+        title: "Önerilen İşlem: Tank Basınç Ayarı & Filtre Kontrolü",
+        desc: "Su akışının yavaşlaması genellikle genleşme tankı havasının bitmesinden veya tıkanan ön filtrelerden kaynaklanır. Aynı gün yerinde müdahale ile çözülür.",
+        msg: "Merhaba Şahin Teknik, arıtma musluğundan su az geliyor, teknik servis için ulaşabilir misiniz?"
+      },
+      {
+        title: "Önerilen İşlem: Ücretsiz Keşif & Sıfır Cihaz Kurulumu",
+        desc: "Mutfak tezgah altı alanınıza ve su basıncınıza en uygun kapalı kasa / pompalı sistem seçenekleri için ücretsiz keşif ve fiyat bilgisi sunuyoruz.",
+        msg: "Merhaba Şahin Teknik, evime yeni su arıtma cihazı taktırmak istiyorum, bilgi alabilir miyim?"
+      }
+    ];
+
+    function selectDiagnosis(index) {
+      const buttons = document.querySelectorAll(".diag-btn");
+      buttons.forEach((btn, i) => {
+        if (i === index) {
+          btn.className = "diag-btn text-left p-3.5 rounded-2xl border-2 border-brand-600 bg-brand-50/70 font-bold text-sm text-slate-900 transition cursor-pointer";
+        } else {
+          btn.className = "diag-btn text-left p-3.5 rounded-2xl border border-slate-200 hover:border-brand-400 font-semibold text-sm text-slate-700 transition cursor-pointer";
+        }
+      });
+
+      const selected = diagnosisData[index];
+      document.getElementById("diagTitle").textContent = selected.title;
+      document.getElementById("diagDesc").textContent = selected.desc;
+      document.getElementById("diagWhatsappBtn").href = `${WHATSAPP_BASE}?text=${encodeURIComponent(selected.msg)}`;
+    }
+
+    // 3. Damacana Tasarruf Hesaplayıcı
+    function calculateSavings() {
+      const bottles = parseInt(document.getElementById("bottleSlider").value, 10);
+      const price = parseInt(document.getElementById("priceSlider").value, 10);
+
+      document.getElementById("bottleCountLabel").textContent = bottles;
+      document.getElementById("bottlePriceLabel").textContent = price;
+
+      const yearly = bottles * price * 52;
+      const threeYear = yearly * 3;
+
+      document.getElementById("yearlyCost").textContent = yearly.toLocaleString("tr-TR") + " TL";
+      document.getElementById("threeYearCost").textContent = threeYear.toLocaleString("tr-TR") + " TL";
+    }
+
+    // 4. Siteyi Tanıdığına Öner / Paylaş
+    function shareSite() {
+      const shareData = {
+        title: "Şahin Teknik | Ev Su Arıtma Sistemleri",
+        text: "Ev su arıtma cihazı satışı ve her marka filtre bakımı için Şahin Teknik: 0533 622 25 24",
+        url: window.location.href
+      };
+
+      if (navigator.share) {
+        navigator.share(shareData).catch(() => {});
+      } else {
+        const waShare = `https://wa.me/?text=${encodeURIComponent(shareData.text + " " + shareData.url)}`;
+        window.open(waShare, "_blank");
+      }
+    }
+
+    // Sayfa açılışında hesaplayıcıyı başlat
+    calculateSavings();
+  </script>
+</body>
+</html>
